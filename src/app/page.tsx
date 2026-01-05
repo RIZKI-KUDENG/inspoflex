@@ -1,3 +1,4 @@
+"use client";
 import { useLenis } from "@/hooks/useLenis";
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
@@ -7,6 +8,7 @@ import SelectedWork from "./components/sections/SelectedWork";
 import WhyInspoflex from "./components/sections/WhyInspoflex";
 import CTA from "./components/sections/CTA";
 export default function Home() {
+  useLenis();
   return (
   <div className="min-h-screen bg-background text-foreground">
       {/* Noise Overlay */}

@@ -22,7 +22,6 @@ const Header = () => {
                 INSPOFLEX
               </span>
             </a>
-
             {/* Desktop Nav */}
             <nav className="hidden md:flex items-center gap-12">
               {menuItems.map((item) => (

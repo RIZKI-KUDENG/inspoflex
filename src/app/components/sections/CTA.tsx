@@ -39,9 +39,9 @@ const CTA = () => {
             className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <Button
-              variant="outline"
+              variant="brutal"
               size="xl"
-              className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+              className="border-primary-foreground bg-primary text-primary-foreground hover:bg-primary-foreground hover:text-primary"
             >
               Start a Project
             </Button>
