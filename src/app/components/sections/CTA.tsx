@@ -17,7 +17,7 @@ const CTA = () => {
           transition={{ duration: 0.8 }}
           className="text-center"
         >
-          <h2 className="text-display text-display-lg md:text-display-xl text-primary-foreground mb-8">
+          <h2 className="text-display text-display-lg md:text-display-lg text-primary-foreground mb-8">
             LET'S BUILD<br />
             SOMETHING<br />
             <span className="text-background">GREAT</span>

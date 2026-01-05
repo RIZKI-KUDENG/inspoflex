@@ -12,7 +12,7 @@ const Hero = () => {
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1], delay: 0.2 }}
-            className="text-display text-display-xl"
+            className="text-display text-display-lg"
           >
             WE BUILD
           </motion.h1>
@@ -23,7 +23,7 @@ const Hero = () => {
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1], delay: 0.3 }}
-            className="text-display text-display-xl text-outline"
+            className="text-display text-display-lg text-outline"
           >
             DIGITAL
           </motion.h1>
@@ -34,7 +34,7 @@ const Hero = () => {
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1], delay: 0.4 }}
-            className="text-display text-display-xl text-primary"
+            className="text-display text-display-lg text-primary"
           >
             PRODUCTS
           </motion.h1>
