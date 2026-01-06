@@ -18,9 +18,9 @@ const CTA = () => {
           className="text-center"
         >
           <h2 className="text-display text-display-lg md:text-display-lg text-primary-foreground mb-8">
-            LET'S BUILD<br />
-            SOMETHING<br />
-            <span className="text-background">GREAT</span>
+            DISKUSI<br />
+            IDE<br />
+            <span className="text-background">KAMU</span>
           </h2>
           
           <motion.p
@@ -29,7 +29,7 @@ const CTA = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-xl text-primary-foreground/80 max-w-lg mx-auto mb-12"
           >
-            Ready to turn your idea into reality? Let's talk.
+            Siap mewujudkan ide Anda? Mari kita bicara.
           </motion.p>
 
           <motion.div
@@ -43,13 +43,13 @@ const CTA = () => {
               size="xl"
               className="border-primary-foreground bg-primary text-primary-foreground hover:bg-primary-foreground hover:text-primary"
             >
-              Start a Project
+              MULAI PROYEK
             </Button>
             <a
-              href="mailto:hello@inspoflex.com"
+              href="mailto:inspoflex@gmail.com"
               className="text-primary-foreground text-lg uppercase tracking-widest hover:underline"
             >
-              hello@inspoflex.com
+              inspoflex@gmail.com
             </a>
           </motion.div>
         </motion.div>

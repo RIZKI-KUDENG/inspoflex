@@ -35,7 +35,7 @@ const WhatWeBuild = () => {
   const isInView = useInView(containerRef, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-32 md:py-48" ref={containerRef}>
+    <section id="service" className="py-32 md:py-48" ref={containerRef}>
       <div className="container mx-auto">
         {/* Section Header */}
         <div className="mb-24 md:mb-32">

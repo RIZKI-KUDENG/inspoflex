@@ -6,9 +6,10 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const menuItems = [
-    { label: "Work", href: "#work" },
-    { label: "About", href: "#about" },
-    { label: "Contact", href: "#contact" },
+    { label: "Masalah", href: "#problem" },
+    { label: "Layanan", href: "#service" },
+    { label: "Proyek", href: "#work" },
+    { label: "Kontak", href: "#contact" },
   ];
 
   return (
@@ -98,15 +99,14 @@ const Header = () => {
               >
                 <div className="flex justify-between items-end text-primary-foreground">
                   <div>
-                    <p className="text-sm uppercase tracking-widest mb-2">Get in touch</p>
-                    <a href="mailto:hello@inspoflex.com" className="text-xl font-medium hover:underline">
-                      hello@inspoflex.com
+                    <p className="text-sm uppercase tracking-widest mb-2">Hubungi Kami</p>
+                    <a href="mailto:inspoflex@gmail.com" className="text-xl font-medium hover:underline">
+                      inspoflex@gmail.com
                     </a>
                   </div>
                   <div className="flex gap-6 text-sm uppercase tracking-widest">
                     <a href="#" className="hover:underline">Instagram</a>
-                    <a href="#" className="hover:underline">Twitter</a>
-                    <a href="#" className="hover:underline">LinkedIn</a>
+                    <a href="#" className="hover:underline">Tiktok</a>
                   </div>
                 </div>
               </motion.div>

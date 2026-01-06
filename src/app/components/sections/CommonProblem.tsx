@@ -31,7 +31,7 @@ const CommonProblems = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section ref={ref} className="py-32 md:py-48">
+    <section id="problem" ref={ref} className="py-32 md:py-48">
       <div className="container mx-auto">
         {/* Header */}
         <motion.div

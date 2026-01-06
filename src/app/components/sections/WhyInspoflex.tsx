@@ -2,6 +2,7 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
+import { useMediaQuery } from "@/hooks/useMediaQuery";
 
 const reasons = [
   {
@@ -34,11 +35,11 @@ const WhyInspoflex = () => {
     offset: ["start start", "end end"],
   });
 
-  // Gerakan hanya terasa di desktop
+const isDesktop = useMediaQuery("(min-width: 768px)");
 const y = useTransform(
   scrollYProgress,
   [0, 1],
-  [0, window.innerWidth < 768 ? 0 : 400]
+  [0, isDesktop ? 400 : 0]
 );
 
   return (

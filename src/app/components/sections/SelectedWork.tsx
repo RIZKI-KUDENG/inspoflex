@@ -6,33 +6,34 @@ import { useRef, useState } from "react";
 const projects = [
   {
     id: 1,
-    title: "NOVA",
-    category: "Web Application",
-    year: "2024",
+    title: "QR ORDERING POS",
+    category: "Sistem Restoran",
+    year: "2025",
     color: "bg-primary",
   },
   {
     id: 2,
-    title: "MERIDIAN",
-    category: "Brand Website",
-    year: "2024",
+    title: "WEBSITE UMKM",
+    category: "Website Bisnis",
+    year: "2025",
     color: "bg-secondary",
   },
   {
     id: 3,
-    title: "PULSE",
-    category: "Digital Product",
-    year: "2023",
+    title: "ADMIN DASHBOARD",
+    category: "Web Application",
+    year: "2025",
     color: "bg-muted",
   },
   {
     id: 4,
-    title: "VERTEX",
-    category: "Creative Tech",
-    year: "2023",
+    title: "CREATIVE AGENCY SITE",
+    category: "Brand Website",
+    year: "2025",
     color: "bg-primary",
   },
 ];
+
 
 const SelectedWork = () => {
   const containerRef = useRef(null);
@@ -50,8 +51,8 @@ const SelectedWork = () => {
           className="mb-24 md:mb-32"
         >
           <h2 className="text-display text-display-md">
-            SELECTED<br />
-            <span className="text-outline">WORK</span>
+            DEMO &<br />
+            <span className="text-outline">CONCEPT</span>
           </h2>
         </motion.div>
 
@@ -127,7 +128,7 @@ const SelectedWork = () => {
             href="#"
             className="inline-flex items-center gap-3 text-lg uppercase tracking-widest hover:text-primary transition-colors duration-300 group"
           >
-            <span>View all projects</span>
+            <span>Lihat semua studi konsep</span>
             <span className="group-hover:translate-x-2 transition-transform duration-300">→</span>
           </a>
         </motion.div>

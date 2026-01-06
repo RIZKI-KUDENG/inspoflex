@@ -25,13 +25,7 @@ const Footer = () => {
               Instagram
             </a>
             <a href="#" className="text-muted-foreground hover:text-foreground transition-colors duration-300">
-              Twitter
-            </a>
-            <a href="#" className="text-muted-foreground hover:text-foreground transition-colors duration-300">
-              LinkedIn
-            </a>
-            <a href="#" className="text-muted-foreground hover:text-foreground transition-colors duration-300">
-              GitHub
+              Tiktok
             </a>
           </div>
 
