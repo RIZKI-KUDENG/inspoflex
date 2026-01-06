@@ -7,6 +7,7 @@ import WhatWeBuild from "./components/sections/WhatWeBuild";
 import SelectedWork from "./components/sections/SelectedWork";
 import WhyInspoflex from "./components/sections/WhyInspoflex";
 import CTA from "./components/sections/CTA";
+import CommonProblems from "./components/sections/CommonProblem";
 export default function Home() {
   useLenis();
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       
       <main>
         <Hero />
+        <CommonProblems />
         <WhatWeBuild />
         <SelectedWork />
         <WhyInspoflex />

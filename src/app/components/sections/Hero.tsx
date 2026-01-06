@@ -14,7 +14,7 @@ const Hero = () => {
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1], delay: 0.2 }}
             className="text-display text-display-lg"
           >
-            WE BUILD
+            BIKIN BISNIS
           </motion.h1>
         </div>
         
@@ -25,7 +25,7 @@ const Hero = () => {
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1], delay: 0.3 }}
             className="text-display text-display-lg text-outline"
           >
-            DIGITAL
+            KAMU JADI 
           </motion.h1>
         </div>
         
@@ -36,7 +36,7 @@ const Hero = () => {
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1], delay: 0.4 }}
             className="text-display text-display-lg text-primary"
           >
-            PRODUCTS
+            DIGITAL
           </motion.h1>
         </div>
 
@@ -48,11 +48,11 @@ const Hero = () => {
           className="mt-12 md:mt-16 flex flex-col md:flex-row md:items-end md:justify-between gap-8"
         >
           <p className="text-lg md:text-xl text-muted-foreground max-w-md leading-relaxed">
-            A creative tech studio crafting bold digital experiences for brands that dare to stand out.
+Nggak perlu pusing soal teknologi. Kami bantu bisnis kamu punya website, sistem, dan tools yang bikin kerjaan lebih gampang.
           </p>
           
           <Button variant="brutal" size="lg">
-            Start a project
+            Mulai Sekarang
           </Button>
         </motion.div>
       </div>
@@ -66,8 +66,8 @@ const Hero = () => {
       >
         <div className="border-t-2 border-foreground pt-6 flex flex-col md:flex-row justify-between gap-4">
           <div className="flex gap-8 text-sm uppercase tracking-widest text-muted-foreground">
-            <span>Based in Indonesia</span>
-            <span>Est. 2024</span>
+            <span>Based in Sukabumi</span>
+            <span>Est. 2025</span>
           </div>
           <div className="text-sm uppercase tracking-widest text-muted-foreground">
             Scroll to explore

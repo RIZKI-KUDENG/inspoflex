@@ -25,7 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${spaceGrotesk.variable} ${syne.variable} antialiased`}
+        className={`${spaceGrotesk.variable} ${syne.variable} antialiased overflow-x-hidden`}
       >
         {children}
       </body>

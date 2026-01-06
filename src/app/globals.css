@@ -90,8 +90,9 @@
     scroll-behavior: auto;
   }
   
-  body {
-    @apply bg-background text-foreground antialiased;
+ body {
+    /* PERBAIKAN RESPONSIVE: Pastikan body juga tidak overflow */
+    @apply bg-background text-foreground antialiased overflow-x-hidden;
     /* Font family sudah dihandle di layout.tsx dan tailwind.config */
   }
 
@@ -227,6 +228,12 @@
     @apply opacity-100;
   }
 }
+
+html {
+    /* PERBAIKAN RESPONSIVE: overflow-x-hidden mencegah scroll samping */
+    @apply bg-background overflow-x-hidden;
+    scroll-behavior: auto;
+  }
 #root {
   max-width: 1280px;
   margin: 0 auto;

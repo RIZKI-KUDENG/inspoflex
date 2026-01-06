@@ -6,23 +6,27 @@ import { useRef } from "react";
 const services = [
   {
     number: "01",
-    title: "Web Applications",
-    description: "Full-stack web apps built with modern frameworks. Fast, scalable, beautiful.",
+    title: "Website Bisnis",
+    description:
+      "Website profesional untuk memperkenalkan bisnis kamu, meningkatkan kepercayaan, dan memudahkan pelanggan menghubungi kamu.",
   },
   {
     number: "02",
-    title: "Brand Websites",
-    description: "High-impact websites that capture attention and convert visitors into customers.",
+    title: "Sistem Operasional Sederhana",
+    description:
+      "Pencatatan order, laporan, atau sistem internal sederhana supaya bisnis lebih rapi dan nggak ribet.",
   },
   {
     number: "03",
-    title: "Digital Products",
-    description: "From MVP to scale. We build products that users love and businesses need.",
+    title: "Digitalisasi Proses Manual",
+    description:
+      "Ubah proses manual seperti catat di buku atau WhatsApp jadi sistem digital yang lebih cepat dan aman.",
   },
   {
     number: "04",
-    title: "Creative Tech",
-    description: "Experimental projects at the intersection of design and technology.",
+    title: "Solusi Custom untuk UMKM",
+    description:
+      "Setiap bisnis itu beda. Kami bantu carikan solusi digital yang sesuai kebutuhan dan budget kamu.",
   },
 ];
 
@@ -42,16 +46,17 @@ const WhatWeBuild = () => {
             className="flex flex-col md:flex-row md:items-end md:justify-between gap-8"
           >
             <h2 className="text-display text-display-md">
-              WHAT WE<br />
-              <span className="text-primary">BUILD</span>
+              APA YANG<br />
+              <span className="text-primary">KAMI BANTU</span>
             </h2>
             <p className="text-lg text-muted-foreground max-w-md">
-              We focus on what we're best at — creating digital products that make an impact.
+              Fokus kami sederhana: membantu bisnis lokal bekerja lebih rapi,
+              efisien, dan siap berkembang secara digital.
             </p>
           </motion.div>
         </div>
 
-        {/* Services Grid */}
+        {/* Services List */}
         <div className="space-y-0">
           {services.map((service, index) => (
             <motion.div
